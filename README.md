@@ -165,31 +165,12 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4" alt="GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=[YOUR_USERNAME]&theme=omni&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
-
-</div>
 
 ---
 
 <!-- ==================== ACTIVITY GRAPH ==================== -->
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github.com/SonuDeshing777/graph?username=[Sohel Deshing]&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="Contribution Graph"/>
-
-</div>
 
 ---
 
@@ -273,7 +254,7 @@ If you like my projects, consider giving them a ⭐.
 
 Your support motivates me to keep learning, building, and sharing!
 
-<a href="https://github.com/SonuDeshing777[Sohel Deshing ]?tab=repositories">
+
  
 </a>
 
