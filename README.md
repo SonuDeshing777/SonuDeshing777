@@ -152,7 +152,7 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
 
 <a href="https://github.com/SonuDeshing777/Modul-3-tier-Project/[Module-3-Tier-Project]">
   <img width="987" height="662" alt="image" src="https://github.com/user-attachments/assets/640a26a8-74c3-4342-971c-2a4a682941de" />
-username=[Sohel Deshing]&repo=[Module-3-Tier-Project]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 2"/>
+username=[Sohel Deshing]&repo=[https://github.com/SonuDeshing777/Modul-3-tier-Project.gitt]
 </a>
 
 
