@@ -150,8 +150,10 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
   <img width="1648" height="912" alt="image" src="https://github.com/user-attachments/assets/6b4fa772-3a69-4044-a57b-d2fddb5c6387" />
 </a>
 
-<a href="https://github.com/SonuDeshing777/Modul-3-tier-Project/[Sohel DeshingE]/[Module-3-Tier-Project">
-  <"https://github.com/user-attachments/assets/48a212e8-c056-4259-9981-d6491a6df75c" />
+<a href="https://github.com/SonuDeshing777/Modul-3-tier-Project/[Module-3-Tier-Project]">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_2]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 2"/>
+</a>
+
 
 </a>
 
@@ -258,29 +260,10 @@ After creating the workflow:
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+<a href="https://www.linkedin.com/in/soheldeshing/[Sohel Deshing]/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://x.com/[YOUR_X_USERNAME]">
-  <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-
-<a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-  <img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-
-<a href="mailto:[YOUR_EMAIL]">
-  <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
 
 </div>
 
