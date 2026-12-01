@@ -71,8 +71,9 @@ I'm a passionate **[YOUR_ROLE]** from **[YOUR_LOCATION]**, interested in buildin
 
 <td width="35%" align="center" valign="middle">
 
-<img src="[C:\Users\HP\Desktop
-]" width="100%" alt="Profile Image"/>
+<img width="460" height="460" alt="image" src="https://github.com/user-attachments/assets/82e7dbae-a460-4ac6-8dcb-6cf9ab0060f0" />
+
+
 
 <br/><br/>
 
