@@ -17,9 +17,9 @@
 
 <br/>
 
-# Hey there, I'm SOHEL DESHING 👋
+# Hey there, I'm [YOUR_NAME] 👋
 
-### CLOUDE AND DEVOPS
+### [YOUR_PROFESSIONAL_TITLE]
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Cloud+%26+DevOps;Building+Scalable+Cloud+Solutions;Automating+Everything+%F0%9F%9A%80;Always+Learning+%26+Growing" alt="Typing SVG" />
@@ -47,20 +47,20 @@
 <tr>
 <td width="65%" valign="middle">
 
-### Hi, I'm SOHEL DESHING!
+### Hi, I'm [YOUR_NAME]!
 
-I'm a passionate **CLOUDE AND DEVOPS ENGINEER** from **PUNE**, interested in building modern, scalable, and reliable technology solutions.
+I'm a passionate **[YOUR_ROLE]** from **[YOUR_LOCATION]**, interested in building modern, scalable, and reliable technology solutions.
 
-- 🎓 **Education:** [B-TECH IN Comuputer Science And Engineering]
-- 💼 **Role:** []
+- 🎓 **Education:** [YOUR_EDUCATION]
+- 💼 **Role:** [YOUR_CURRENT_ROLE]
 - ☁️ **Cloud:** [AWS / AZURE / GCP]
 - ⚙️ **Specialization:** [DEVOPS / MULTI-CLOUD / CLOUD ENGINEERING]
 - 🐳 **Containers:** Docker & Kubernetes
 - 🔄 **CI/CD:** Jenkins & GitHub Actions
 - 🏗️ **Infrastructure as Code:** Terraform & OpenTofu
 - 🐧 **Operating System:** Linux
-- 📚 **Currently Learning:** CURRENTLY_LEARNING
-- 🎯 **Goal:** 
+- 📚 **Currently Learning:** [CURRENTLY_LEARNING]
+- 🎯 **Goal:** [YOUR_CAREER_GOAL]
 - 🤝 **Open to:** Collaboration, Projects & Opportunities
 
 <br/>
@@ -71,8 +71,8 @@ I'm a passionate **CLOUDE AND DEVOPS ENGINEER** from **PUNE**, interested in bui
 
 <td width="35%" align="center" valign="middle">
 
- src="https://github.com/user-attachments/assets/77bb8d1e-83b2-4a0e-b313-d8f93bd7b145" 
- 
+<img src="[<img width="460" height="460" alt="image" src="https://github.com/user-attachments/assets/48838378-2c33-4e1e-a25e-bb76d96b9756" />
+]" width="100%" alt="Profile Image"/>
 
 <br/><br/>
 
@@ -144,15 +144,21 @@ I'm a passionate **CLOUDE AND DEVOPS ENGINEER** from **PUNE**, interested in bui
 
 <div align="center">
 
-<a href="https://github.com/[SonuDeshing777]/[PROJECT_1]">
+<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_1]">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_1]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 1"/>
 </a>
 
-<a href="https://github.com/[SonuDeshing777]/[PROJECT_2]">
+<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_2]">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_2]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 2"/>
 </a>
 
+<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_3]">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_3]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 3"/>
+</a>
 
+<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_4]">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_4]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 4"/>
+</a>
 
 </div>
 
