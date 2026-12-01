@@ -146,8 +146,8 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
 <div align="center">
 
 <a href="https://github.com/[Sohel Deshing]/[AWS Project]">
-  <img src="<img width="1648" height="912" alt="image" src="https://github.com/user-attachments/assets/6b4fa772-3a69-4044-a57b-d2fddb5c6387" />
-?username= Sohel Deshing&repo=[PROJECT_1]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 1"/>
+  <img width="1648" height="912" alt="image" src="https://github.com/user-attachments/assets/6b4fa772-3a69-4044-a57b-d2fddb5c6387" />
+?username= Sohel Deshing&repo=[PROJECT_1]
 </a>
 
 <a href="https://github.com/[YOUR_USERNAME]/[PROJECT_2]">
