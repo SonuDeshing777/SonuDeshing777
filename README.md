@@ -152,7 +152,7 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
 
 <a href="https://github.com/SonuDeshing777/Modul-3-tier-Project/[Module-3-Tier-Project]">
   <img width="987" height="662" alt="image" src="https://github.com/user-attachments/assets/640a26a8-74c3-4342-971c-2a4a682941de" />
-username=[Sohel Deshing]&repo=[https://github.com/SonuDeshing777/Modul-3-tier-Project.gitt]
+
 </a>
 
 
@@ -187,7 +187,7 @@ username=[Sohel Deshing]&repo=[https://github.com/SonuDeshing777/Modul-3-tier-Pr
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="Contribution Graph"/>
+<img width="100%" src="https://github.com/SonuDeshing777/graph?username=[Sohel Deshing]&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="Contribution Graph"/>
 
 </div>
 
@@ -195,13 +195,6 @@ username=[Sohel Deshing]&repo=[https://github.com/SonuDeshing777/Modul-3-tier-Pr
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
-
-</div>
 
 <!--
 GitHub Action Setup:
@@ -280,8 +273,8 @@ If you like my projects, consider giving them a ⭐.
 
 Your support motivates me to keep learning, building, and sharing!
 
-<a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_My_Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
+<a href="https://github.com/SonuDeshing777[Sohel Deshing ]?tab=repositories">
+ 
 </a>
 
 </div>
@@ -296,8 +289,8 @@ Your support motivates me to keep learning, building, and sharing!
 
 **Let's Connect, Collaborate & Build Something Amazing!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn" width="100%" alt="Pink Waving Footer"/>
 
-<sub>Designed with 💗 by [YOUR_NAME] | © [YOUR_YEAR]</sub>
+
+<sub>Designed with 💗 by [Sohel Deshing] | © [2026]</sub>
 
 </div>
