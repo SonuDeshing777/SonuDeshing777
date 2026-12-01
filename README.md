@@ -8,11 +8,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn">
-  <img width="100%" alt="GitHub Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn">
-</picture>
+
 
 <br/>
 
@@ -26,11 +22,7 @@
 
 <br/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=[Sohel Deshing ]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/[Sohel Deshing]?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/[SOhel Deshing]?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1a1b27" alt="GitHub Stars"/>
-</p>
+
 
 **Building | Learning | Automating | Innovating**
 
