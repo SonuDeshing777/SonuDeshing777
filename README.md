@@ -1,10 +1,9 @@
-
+<!--
 ╔══════════════════════════════════════════════════════════════╗
 ║                  GITHUB PROFILE README                       ║
 ║              Replace all placeholders with your details      ║
 ╚══════════════════════════════════════════════════════════════╝
-
-
+-->
 <!-- ==================== BANNER ==================== -->
 
 <div align="center">
@@ -28,9 +27,9 @@
 <br/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1a1b27" alt="GitHub Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=[Sohel Deshing ]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/[Sohel Deshing]?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/[SOhel Deshing]?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1a1b27" alt="GitHub Stars"/>
 </p>
 
 **Building | Learning | Automating | Innovating**
