@@ -71,7 +71,7 @@ I'm a passionate **CLOUDE AND DEVOPS ENGINEER** from **PUNE**, interested in bui
 
 <td width="35%" align="center" valign="middle">
 
-<img src="[YOUR_PROFILE_IMAGE_URL]" width="100%" alt="Profile Image"/>
+<img src="[https://avatars.githubusercontent.com/u/151770142?v=4]" width="100%" alt="Profile Image"/>
 
 <br/><br/>
 
