@@ -145,22 +145,16 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
 
 <div align="center">
 
-<a href="https://github.com/[Sohel Deshing]/[AWS Project]">
+<a href="https://github.com/SonuDeshing777/aws-ecomerce-Application-Multiple-services/ [Sohel Deshing]/[AWS Project]">  
+  
   <img width="1648" height="912" alt="image" src="https://github.com/user-attachments/assets/6b4fa772-3a69-4044-a57b-d2fddb5c6387" />
-?username= Sohel Deshing&repo=[PROJECT_1]
 </a>
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_2]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_2]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 2"/>
+<a href="https://github.com/SonuDeshing777/Modul-3-tier-Project/[Sohel DeshingE]/[Module-3-Tier-Project">
+  <"https://github.com/user-attachments/assets/48a212e8-c056-4259-9981-d6491a6df75c" />
+
 </a>
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_3]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_3]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 3"/>
-</a>
-
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_4]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_4]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 4"/>
-</a>
 
 </div>
 
