@@ -17,9 +17,9 @@
 
 <br/>
 
-# Hey there, I'm [YOUR_NAME] 👋
+# Hey there, I'm 𝑺𝑶𝑯𝑬𝑳 𝑫𝑬𝑺𝑯𝑰𝑵𝑮 👋
 
-### [YOUR_PROFESSIONAL_TITLE]
+### ☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬𝒏𝒈𝒊𝒏𝒆𝒆𝒓 🚀
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Cloud+%26+DevOps;Building+Scalable+Cloud+Solutions;Automating+Everything+%F0%9F%9A%80;Always+Learning+%26+Growing" alt="Typing SVG" />
@@ -47,20 +47,20 @@
 <tr>
 <td width="65%" valign="middle">
 
-### Hi, I'm [YOUR_NAME]!
+### Hi, I'm 𝑺𝑶𝑯𝑬𝑳 𝑫𝑬𝑺𝑯𝑰𝑵𝑮 !
 
-I'm a passionate **[YOUR_ROLE]** from **[YOUR_LOCATION]**, interested in building modern, scalable, and reliable technology solutions.
+I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬𝒏𝒈𝒊𝒏𝒆𝒆𝒓 🚀** from **📍 𝑷𝒖𝒏𝒆, 𝑰𝒏𝒅𝒊𝒂 🇮🇳**, interested in building modern, scalable, and reliable technology solutions.
 
-- 🎓 **Education:** [YOUR_EDUCATION]
-- 💼 **Role:** [YOUR_CURRENT_ROLE]
-- ☁️ **Cloud:** [AWS / AZURE / GCP]
-- ⚙️ **Specialization:** [DEVOPS / MULTI-CLOUD / CLOUD ENGINEERING]
+- 🎓 **Education:** B-Tech
+- 💼 **Role:** 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬𝒏𝒈𝒊𝒏𝒆𝒆𝒓 
+- ☁️ **Cloud:** AWS / AZURE / GCP
+- ⚙️ **Specialization:**[DEVOPS / MULTI-CLOUD / CLOUD ENGINEERING
 - 🐳 **Containers:** Docker & Kubernetes
 - 🔄 **CI/CD:** Jenkins & GitHub Actions
 - 🏗️ **Infrastructure as Code:** Terraform & OpenTofu
 - 🐧 **Operating System:** Linux
-- 📚 **Currently Learning:** [CURRENTLY_LEARNING]
-- 🎯 **Goal:** [YOUR_CAREER_GOAL]
+- 📚 **Currently Learning:** CURRENTLY_LEARNING
+- 🎯 **Goal:** 🎯 𝑮𝒐𝒂𝒍: 𝑻𝒐 𝑺𝒕𝒂𝒓𝒕 𝑴𝒚 𝑪𝒂𝒓𝒆𝒆𝒓 𝒘𝒊𝒕𝒉 𝒂 𝑮𝒐𝒐𝒅 𝑪𝒐𝒎𝒑𝒂𝒏𝒚 𝒂𝒏𝒅 𝑮𝒓𝒐𝒘 𝒂𝒔 𝒂 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬𝒏𝒈𝒊𝒏𝒆𝒆𝒓 🚀
 - 🤝 **Open to:** Collaboration, Projects & Opportunities
 
 <br/>
@@ -109,7 +109,7 @@ I'm a passionate **[YOUR_ROLE]** from **[YOUR_LOCATION]**, interested in buildin
 
 ### 🌐 Web Development & Databases
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql&theme=dark" alt="Development Skills"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,mysql&theme=dark" alt="Development Skills"/>
 
 </div>
 
@@ -145,8 +145,9 @@ I'm a passionate **[YOUR_ROLE]** from **[YOUR_LOCATION]**, interested in buildin
 
 <div align="center">
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_1]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_1]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 1"/>
+<a href="https://github.com/[Sohel Deshing]/[AWS Project]">
+  <img src="<img width="1648" height="912" alt="image" src="https://github.com/user-attachments/assets/6b4fa772-3a69-4044-a57b-d2fddb5c6387" />
+?username= Sohel Deshing&repo=[PROJECT_1]&theme=omni&hide_border=true&title_color=EF93C4" alt="Project 1"/>
 </a>
 
 <a href="https://github.com/[YOUR_USERNAME]/[PROJECT_2]">
