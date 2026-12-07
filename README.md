@@ -136,26 +136,13 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
 
 This project focuses on deploying a full-stack web application on AWS using EC2 and RDS MySQL. The database is configured on Amazon RDS, the backend application is deployed on a Backend EC2 instance, and the frontend is hosted on a Frontend EC2 instance using Nginx.
 
-## 🎯 Project Objectives
-- Create and configure RDS MySQL.
-- Connect Backend EC2 to RDS.
-- Import the database schema.
-- Deploy the backend application.
-- Configure Frontend EC2.
-- Deploy frontend using Nginx.
-
-## 🛠️ Technologies Used
-AWS | EC2 | RDS MySQL | Linux | Backend | Frontend | Nginx
-
-## ✅ Expected Outcome
-A fully deployed AWS full-stack application with frontend, backend, and MySQL database connectivity.
 
 
 ## 🚀 Project-2 AWS Monitoring Project using Terraform
 
 This project automates AWS infrastructure using Terraform by creating VPC, Bastion Host, frontend and backend EC2 instances, ALBs, and RDS. It also configures Launch Templates and Auto Scaling Groups to provide scalable, reliable, and highly available infrastructure.
-
 **Technologies:** AWS | Terraform | VPC | EC2 | ALB | RDS | Bastion Host | Launch Templates | Auto Scaling Groups.
+
 
 ## 🚀Project-3 Microservices Project on AWS EKS
 
