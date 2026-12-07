@@ -144,8 +144,8 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
   <img width="987" height="662" alt="image" src="https://github.com/user-attachments/assets/640a26a8-74c3-4342-971c-2a4a682941de" />
 
 </a>
-<project-3 -AWS Microservice Project>
-<This project focuses on deploying a containerized microservices application on Amazon Elastic Kubernetes Service (EKS) using modern DevOps and cloud-native technologies.
+<Project-3 -AWS Microservice Project
+This project focuses on deploying a containerized microservices application on Amazon Elastic Kubernetes Service (EKS) using modern DevOps and cloud-native technologies.
 
 The AWS infrastructure is provisioned using Terraform. The application consists of separate frontend and backend services, which are deployed inside Kubernetes using Kubernetes manifests.
 GitHub is used for source-code management and secrets configuration, while ArgoCD implements GitOps-based continuous delivery to synchronize application deployments from the Git repository to the EKS cluster.
