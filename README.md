@@ -148,7 +148,7 @@ This project automates AWS infrastructure using Terraform by creating VPC, Basti
 ## 🚀Project-3 Microservices Project on AWS EKS
 
 This project demonstrates an end-to-end DevOps deployment of a microservices application on AWS EKS using Terraform, Kubernetes, GitHub, and ArgoCD. NGINX Ingress manages application traffic, while Prometheus and Grafana provide monitoring and the EFK Stack (Elasticsearch, Fluent Bit, and Kibana) provides centralized logging. The project automates infrastructure provisioning, application deployment, monitoring, and log management using modern DevOps practices.
-## 🛠️ Technologies Used----- AWS | Terraform | Amazon EKS | Kubernetes | Git & GitHub | NGINX Ingress | ArgoCD | Prometheus | Grafana | Elasticsearch | Fluent Bit | Kibana
+##🛠️ Technologies Used — AWS | Terraform | Amazon EKS | Kubernetes | Git & GitHub | NGINX Ingress | ArgoCD | Prometheus | Grafana | Elasticsearch | Fluent Bit | Kibana
 
 
 
