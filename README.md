@@ -132,22 +132,23 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 📌 Featured Projects
-## 📌 Project 1-AWS Full Stack 
+## 📌 Project 1-AWS Full Stack Project
 
 This project focuses on deploying a full-stack web application on AWS using EC2 and RDS MySQL. The database is configured on Amazon RDS, the backend application is deployed on a Backend EC2 instance, and the frontend is hosted on a Frontend EC2 instance using Nginx.
 
+🛠️ Technologies Used------AWS | EC2 | RDS MySQL | Linux | Backend | Frontend | Nginx
 
 
 ## 🚀 Project-2 AWS Monitoring Project using Terraform
 
 This project automates AWS infrastructure using Terraform by creating VPC, Bastion Host, frontend and backend EC2 instances, ALBs, and RDS. It also configures Launch Templates and Auto Scaling Groups to provide scalable, reliable, and highly available infrastructure.
-**Technologies:** AWS | Terraform | VPC | EC2 | ALB | RDS | Bastion Host | Launch Templates | Auto Scaling Groups.
+**Technologies:** ------AWS | Terraform | VPC | EC2 | ALB | RDS | Bastion Host | Launch Templates | Auto Scaling Groups.
 
 
 ## 🚀Project-3 Microservices Project on AWS EKS
 
 This project demonstrates an end-to-end DevOps deployment of a microservices application on AWS EKS using Terraform, Kubernetes, GitHub, and ArgoCD. NGINX Ingress manages application traffic, while Prometheus and Grafana provide monitoring and the EFK Stack (Elasticsearch, Fluent Bit, and Kibana) provides centralized logging. The project automates infrastructure provisioning, application deployment, monitoring, and log management using modern DevOps practices.
-
+## 🛠️ Technologies Used----- AWS | Terraform | Amazon EKS | Kubernetes | Git & GitHub | NGINX Ingress | ArgoCD | Prometheus | Grafana | Elasticsearch | Fluent Bit | Kibana
 
 
 
