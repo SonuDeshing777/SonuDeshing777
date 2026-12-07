@@ -133,29 +133,49 @@ I'm a passionate **☁️ 𝑪𝒍𝒐𝒖𝒅 & 𝑫𝒆𝒗𝑶𝒑𝒔 𝑬�
 
 ## 📌 Featured Projects
 
-<div align="center">
 
-<a href="https://github.com/SonuDeshing777/aws-ecomerce-Application-Multiple-services/ [Sohel Deshing]/[AWS Project]">  
-  
-  <img width="1648" height="912" alt="image" src="https://github.com/user-attachments/assets/6b4fa772-3a69-4044-a57b-d2fddb5c6387" />
-</a>
+# 🚀 Microservices Project on AWS EKS
 
-<a href="https://github.com/SonuDeshing777/Modul-3-tier-Project/[Module-3-Tier-Project]">
-  <img width="987" height="662" alt="image" src="https://github.com/user-attachments/assets/640a26a8-74c3-4342-971c-2a4a682941de" />
+## 📌 Project Description
 
-</a>
-<Project-3 -AWS Microservice Project
-This project focuses on deploying a containerized microservices application on Amazon Elastic Kubernetes Service (EKS) using modern DevOps and cloud-native technologies.
+This project demonstrates an end-to-end DevOps implementation of a Microservices Application on AWS EKS (Elastic Kubernetes Service).
 
-The AWS infrastructure is provisioned using Terraform. The application consists of separate frontend and backend services, which are deployed inside Kubernetes using Kubernetes manifests.
-GitHub is used for source-code management and secrets configuration, while ArgoCD implements GitOps-based continuous delivery to synchronize application deployments from the Git repository to the EKS cluster.
-NGINX Ingress Controller manages external application traffic and routes requests to the appropriate services. For monitoring and logging, Prometheus and Grafana are used to monitor cluster and application metrics, while the EFK stack (Elasticsearch, Fluent Bit and Kibana) collects, stores and visualizes application logs.
-The final application is accessed through an Ingress endpoint, allowing users to interact with the frontend and backend services.>
+The AWS infrastructure is created using Terraform. The application frontend and backend are deployed as separate microservices using Kubernetes.
 
-</a>
+GitHub is used for source code management, and ArgoCD is used to implement GitOps-based continuous deployment.
 
+NGINX Ingress Controller manages incoming application traffic and routes requests to the appropriate services.
 
-</div>
+For monitoring, Prometheus and Grafana are used to monitor application and cluster performance. The EFK Stack (Elasticsearch, Fluent Bit, and Kibana) is implemented for centralized log management.
+
+## 🎯 Project Objectives
+
+- Automate AWS infrastructure using Terraform.
+- Deploy microservices on Amazon EKS.
+- Implement GitOps using ArgoCD.
+- Configure NGINX Ingress for traffic management.
+- Implement centralized logging using EFK.
+- Monitor applications using Prometheus and Grafana.
+- Deploy and manage frontend and backend services.
+
+## 🛠️ Technologies Used
+
+- AWS
+- Terraform
+- Amazon EKS
+- Kubernetes
+- Git & GitHub
+- NGINX Ingress
+- ArgoCD
+- Prometheus
+- Grafana
+- Elasticsearch
+- Fluent Bit
+- Kibana
+
+## ✅ Expected Outcome
+
+A fully deployed microservices application on AWS EKS with automated infrastructure provisioning, GitOps-based deployment, centralized logging, and application monitoring.
 
 ---
 
