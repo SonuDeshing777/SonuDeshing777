@@ -232,7 +232,7 @@ After creating the workflow:
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://profile-three-ecru-93.vercel.app/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/vercel-Connect-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/>
 </a>
 
 
